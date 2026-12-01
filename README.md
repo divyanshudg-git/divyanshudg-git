@@ -93,12 +93,15 @@
       <img src="https://img.shields.io/badge/Tech-Flask%20%7C%20ML%20%7C%20Next.js-blue?style=for-the-badge" />
     </td>
     <td align="center">
-      🔹 <strong>Project C</strong><br/>
-      <em>What makes it cool</em><br/><br/>
-      <a href="https://github.com/divyanshudg-git">
-        <img src="https://img.shields.io/badge/Repo-GitHub-black?style=for-the-badge&logo=github" />
+      🔹 <strong>RailSense AI</strong><br/>
+      <em>Metro air-compressor failure prediction with XGBoost and an interactive train simulation.</em><br/><br/>
+      <a href="https://railsenseai.vercel.app/">
+        <img src="https://img.shields.io/badge/Website-RailSense_AI-blue?style=for-the-badge&logo=vercel" />
+      </a>
+      <a href="https://railsenseai-simulation.vercel.app/">
+        <img src="https://img.shields.io/badge/Live_Simulation-Open-green?style=for-the-badge&logo=vercel" />
       </a><br/>
-      <img src="https://img.shields.io/badge/Tech-React%20%7C%20Firebase-blue?style=for-the-badge&logo=react&logoColor=61DAFB" />
+      <img src="https://img.shields.io/badge/Tech-XGBoost%20%7C%20Python%20%7C%20React-blue?style=for-the-badge" />
     </td>
   </tr>
 </table>
